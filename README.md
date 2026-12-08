@@ -1,48 +1,31 @@
 # Amirabbas Asadi
-Hi There! I'm Amirabbas, Currently an independent researcher in Computer Science and AI
 
-## 📔 Research Interests
-- **Probabilistic Machine Learning**
-  - Probabilistic Graphical Models
-  - Probabilistic Programming
-  - Deep Generative Models : Energy-Based Models, VAE, Normalizing Flows, Diffusion Models
-  - Approximate Bayesian Inference (MCMC, VI)
-- **Reinforcement Learning** & Multi-Agent Systems
-- **High-Performance Scientific Computing**
-  - Parallel and Distributed Programming  
-  - Simulation
-  - Numerical Linear Algebra
-  - Developing ODE/PDE/SDE solvers
+I'm a probabilistic machine learning research scientist at [UnQi](https://unqi.org). I study how to make decisions under uncertainty, with a focus on Bayesian reinforcement learning and the geometry of probabilistic inference.
 
-## 👨‍💻 Technical Skills
-- Programming : **C/C++**, **Julia**, **Python**
-- Parallel and Distributed Programming
-  - CPU Parallel Programming: **OpenMP**, **TBB**
-  - GPU Programming: **CUDA**
-  - Distributed Programming: **MPI**
-  - Hybrid Parallelism
-- Deep Learning: **PyTorch**, **JAX**
-- Graph Learning: PyTorch Geometric
-- Image Processing: **OpenCV**
-- Probabilistic Programming: **Pyro**, PyMC3, JAGS
-- Physics Simulation
-- 2D/3D Data Visualization
-- Git, Linux and Bash script
-- LaTeX
+[Website](https://amirabbasasadi.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=cMNhb84AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/amirabbas-asadi/) · [Email](mailto:amir.asadi78@sharif.edu)
 
-## 👨‍🎓 Education
-- MSc Applied Mathematics
-  - Sharif University of Technology
-  - Field: Stochastic Mathematics & Data Science
-- BSc Computer Engineering
-  - Bu-Ali Sina University
-  - Graduation: 2022
-  - GPA: 3.92/4.0  
- 
-## 💻 Open Source Projects:
-- RockyML: A high-performance scientific computing framework
-- MetaTS: Meta-Learning for Time Series Forecasting
-- AugmentTS: Data Augmentation Time Serie Data using Deep Generative Models
-- Neural Fractal: Generating Fractals using Complex-Valued Neural Networks
-- Babai: A C++ Optimization Library
-- Shotor: An Open OCR dataset for Persian
+## Research interests
+
+- **Probabilistic AI:** probabilistic programming, Bayesian inference, and Bayesian deep learning.
+- **Sequential decision-making:** Bayesian reinforcement learning and active inference.
+- **Stochastic mathematics:** gradient flows, optimal transport, information geometry, and differential and mean-field games.
+
+## Selected open-source projects
+
+- [**GeometricInference.jl**](https://github.com/planning-with-geometry/GeometricInference.jl/): A geometric grammar of probabilistic inference
+- [**NonparametricVI.jl**](https://bayesianrl.github.io/NonparametricVI.jl): A Julia framework for particle-based and nonparametric variational inference.
+- [**Zagros**](https://amirabbasasadi.github.io/RockyML): An optimization framework for computing clusters, built with C++, MPI, TBB, and a custom language called Dena.
+- [**MetaTS**](https://github.com/DrSasanBarak/metats): Meta-learning for time-series forecasting.
+- [**AugmentTS**](https://github.com/DrSasanBarak/AugmentTS): Time-series data augmentation with deep generative models.
+- [**Neural Fractal**](https://amirabbasasadi.github.io/neural-fractal/): Fractal generation with complex-valued neural networks.
+
+## Research and teaching
+
+- **Preprint:** [Planning With Geometry: Designing Algorithms Through Probabilistic Inference](https://planning-with-geometry.github.io) (2026).
+- **Lecture series:** *Stein’s Method for Machine Learning* (2026). Slides: [An Introduction to Stein’s Method](https://zenodo.org/records/23667402) · [From Dynamics to Stein’s Method](https://zenodo.org/records/24057468) · [From Langevin to Stein](https://zenodo.org/records/24657537).
+- **Course:** [Probabilistic Machine Learning with Julia](https://www.youtube.com/playlist?list=PLpIquQ_DMJSFr3_SXHe3ZbiZInTFaXugb), Kharazmi University (2025). Topics range from Gaussian processes to decision-making with probabilistic models.
+
+## Education
+
+- **M.Sc. in Applied Mathematics**, Sharif University of Technology (2023–2026), specializing in stochastic mathematics and data science. Thesis: [*Rethinking Bayesian Reinforcement Learning*](https://bayesianrl.github.io/).
+- **B.Sc. in Computer Engineering**, Bu-Ali Sina University (2017–2022). Final project: *Creating Artificial Languages in Multi-Agent Systems*.
